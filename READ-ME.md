@@ -128,7 +128,7 @@
 
 ## ERD
 
-<img src="src/main/resources/static/images/ERD.png" width="900px" height="500px">
+<img src="https://github.com/jump6923/Sappun/blob/develop/src/main/resources/static/images/ERD.png" width="900px" height="500px">
 
 ## Technical Decision
 
